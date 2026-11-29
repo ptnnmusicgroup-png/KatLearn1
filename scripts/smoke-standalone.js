@@ -22,6 +22,8 @@ async function main(){
  assert.ok(!studyStudio.includes('multi-subject Kat AI'));
  assert.ok(studyCoach.includes('PHẠM VI DUY NHẤT'));
  assert.ok(studyCoach.includes('const chatInstruction='));
+ assert.ok(studyCoach.includes('Grammar, Writing, Speaking, Listening, Reading'));
+ assert.ok(!studyCoach.includes('history.length>10'));
  assert.ok(studyCoach.includes('const history=Array.isArray(body.history)?body.history.slice(-10)'));
  assert.ok(studyHtml.includes('id=\"katChatMessages\"'));
  assert.ok(studyHtml.includes('AI LEARNING ASSISTANT'));
