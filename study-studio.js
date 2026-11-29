@@ -58,7 +58,7 @@ $("#studyRemoveImage")?.addEventListener("click",()=>{imageAttachment=null;$("#s
 $("#studyClearMaterial")?.addEventListener("click",()=>{$("#studyMaterial").value="";$("#studyMaterialFile").value="";$("#studyFileName").textContent="Chưa có tệp"});
 window.addEventListener("8b1-auth-change",renderSavedPlan);window.addEventListener("katlearn-account-ready",renderSavedPlan);renderSavedPlan();setMode("plan");
 
- // Chat-first, multi-subject Kat AI. History is kept in memory for this tab only.
+ // Chat-first, English-only KatAI. History is kept in memory for this tab only.
  const chatMessages=$("#katChatMessages"),chatInput=$("#katChatInput"),chatSend=$("#katChatSend"),chatHistory=[];
  let chatMaterial="",chatImage=null,chatBusy=false;
  function chatAppend(role,title,body,sections=[]){const node=document.createElement("div");node.className="kat-chat-msg "+role;const heading=document.createElement("div");heading.className="chat-title";heading.textContent=title|| (role==="user"?"Bạn":"Kat AI");node.appendChild(heading);if(body){const p=document.createElement("p");p.textContent=body;node.appendChild(p)}(sections||[]).forEach(section=>{const h=document.createElement("h4");h.textContent=section.heading||"Giải thích";node.appendChild(h);const p=document.createElement("p");p.textContent=section.body||"";node.appendChild(p)});chatMessages.appendChild(node);chatMessages.scrollTop=chatMessages.scrollHeight;return node}
