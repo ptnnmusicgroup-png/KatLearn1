@@ -26,7 +26,7 @@ async function main(){
  assert.ok(!studyCoach.includes('history.length>10'));
  assert.ok(studyCoach.includes('const history=Array.isArray(body.history)?body.history.slice(-10)'));
  assert.ok(studyHtml.includes('id=\"katChatMessages\"'));
- assert.ok(studyHtml.includes('AI LEARNING ASSISTANT'));
+ assert.ok(studyHtml.includes('ENGLISH LEARNING ASSISTANT'));
  assert.ok(studyStudio.includes('&&String(answer||"").trim())){'));
  assert.ok(studyStudio.includes('!String(focusOverride||"").trim()'));
  assert.ok(revisionExam.includes('answerResults[index]=good'));
