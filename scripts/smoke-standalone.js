@@ -18,7 +18,11 @@ async function main(){
  assert.ok(studyCoach.includes('new Set([\"chat\",\"plan\"'));
  assert.ok(studyCoach.includes('mode===\"chat\"?5000:1200'));
  assert.ok(studyCoach.includes('const chatPrompt='));
- assert.ok(studyStudio.includes('Chat-first, multi-subject Kat AI.'));
+ assert.ok(studyStudio.includes('Chat-first, English-only KatAI.'));
+ assert.ok(!studyStudio.includes('multi-subject Kat AI'));
+ assert.ok(studyCoach.includes('PHẠM VI DUY NHẤT'));
+ assert.ok(studyCoach.includes('const chatInstruction='));
+ assert.ok(studyCoach.includes('const history=Array.isArray(body.history)?body.history.slice(-10)'));
  assert.ok(studyHtml.includes('id=\"katChatMessages\"'));
  assert.ok(studyHtml.includes('AI LEARNING ASSISTANT'));
  assert.ok(studyStudio.includes('&&String(answer||"").trim())){'));
